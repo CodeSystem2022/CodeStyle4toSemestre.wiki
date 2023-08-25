@@ -1,4 +1,4 @@
-## Welcome to the CodeStyle3erSemestre wiki!
+## Welcome to the CodeStyle 4to Semestre wiki!
 
 ![](https://raw.githubusercontent.com/CodeSystem2022/CodeStyle3erSemestre/main/asets/Make%20your%20README.png)
 
