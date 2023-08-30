@@ -5,9 +5,8 @@
 ***
 
 **_DESCRIPCIÓN_**
-
-***
-- Este es el repositorio del grupo CodeStyle correspondiente al cuarto semestre de la Tecnicatura Universitaria en Programación de UTN FRSR -
+_Este es el repositorio del grupo CodeStyle correspondiente al cuarto semestre de la Tecnicatura Universitaria en Programación de UTN FRSR_
+***  
 
 ### Queremos compartir en nuestra Wiki un poco de la organización que llevamos a cabo como Equipo:
 
