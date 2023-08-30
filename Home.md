@@ -4,7 +4,7 @@
 
 ***
 
-**DESCRIPCIÓN**
+**_DESCRIPCIÓN_**
 
 ***
 - Este es el repositorio del grupo CodeStyle correspondiente al cuarto semestre de la Tecnicatura Universitaria en Programación de UTN FRSR -
@@ -19,22 +19,21 @@ Seguimos las clases del profesor Ariel Betancud y las subimos, cada miembro del 
 ***
 ### Los lenguajes utilizados son:
 
-* ---- Java (avanzado) ----
- 01- Aplicación Sistema de Estudiantes #3
- 02- Aplicación Sistema de Estudiantes  con Spring Boot #1
- 03- Aplicación Sistema de Estudiantes  con Spring Boot #2
-* -Node
-   01- Instalaciones necesarias
-   02- Hola Mundo desde Node
+* ---- Java (avanzado) ----  
+ 01- Aplicación Sistema de Estudiantes #3  
+ 02- Aplicación Sistema de Estudiantes  con Spring Boot #1  
+ 03- Aplicación Sistema de Estudiantes  con Spring Boot #2  
+* -Node  
+   01- Instalaciones necesarias  
+   02- Hola Mundo desde Node  
 
-* ---- Python ----
- 01- Creación Clase Usuario
- 02- Profundizando Python con Sistemas numericos #1
+* ---- Python ----  
+ 01- Creación Clase Usuario  
+ 02- Profundizando Python con Sistemas numericos #1  
 
-* ---- JavaScript ----
- 01- E-comercie basico #1
- 02- E-commerce basico #2
-
+* ---- JavaScript ----  
+ 01- E-comercie basico #1  
+ 02- E-commerce basico #2  
 
 Actualmente estamos utilizando PostgreSQL como base de datos en las tareas de Python.
 En Java estamos trabajando con MySQL como base de datos.
@@ -49,3 +48,4 @@ En Java estamos trabajando con MySQL como base de datos.
 * Ivana Germir
 * Adriana Da Silva
 * Juan Pablo Ayoroa
+***
